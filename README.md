@@ -1,6 +1,6 @@
 # Hi, I'm podori2-sec 👋
 
-Welcome to my world of ADHA
+Welcome to the little corner of a university student studying security on my own — one bug at a time.
 
 Security researcher digging into **AI × Security**, **OT/ICS**, and **system & network vulnerabilities**.
 I build testbeds, break things on purpose, and report what I find.
@@ -24,10 +24,10 @@ I build testbeds, break things on purpose, and report what I find.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![System Hacking](https://img.shields.io/badge/System%20Hacking-FF4444?style=flat-square)
-![Network Security](https://img.shields.io/badge/Network%20Security-0078D7?style=flat-square)
-![OT/ICS](https://img.shields.io/badge/OT%2FICS-F28C28?style=flat-square)
-![AI Security](https://img.shields.io/badge/AI%20Security-6E40C9?style=flat-square)
+![System Hacking](https://img.shields.io/badge/System%20Hacking-FF4444?style=flat-square&logo=kalilinux&logoColor=white)
+![Network Security](https://img.shields.io/badge/Network%20Security-0078D7?style=flat-square&logo=wireshark&logoColor=white)
+![OT/ICS](https://img.shields.io/badge/OT%2FICS-F28C28?style=flat-square&logo=siemens&logoColor=white)
+![AI Security](https://img.shields.io/badge/AI%20Security-6E40C9?style=flat-square&logo=huggingface&logoColor=white)
 
 ---
 
