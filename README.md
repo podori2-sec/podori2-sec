@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Badtz_maru-3
+# 👋 Hi, I'm podori2-sec
 
 Welcome to my world of ADHA
 
@@ -20,9 +20,9 @@ Welcome to my world of ADHA
 
 ### 📊 GitHub Stats
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Badtz-Maru-3&theme=github_dark)
+![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=podori2-sec&theme=github_dark)
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Badtz-Maru-3&theme=github_dark)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Badtz-Maru-3&theme=github_dark)
+![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=podori2-sec&theme=github_dark)
+![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=podori2-sec&theme=github_dark)
 
 ---
